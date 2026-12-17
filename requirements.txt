@@ -1,0 +1,9 @@
+# PyTorch só para CPU:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+opencv-python
+pillow
+numpy
+pytesseract
+transformers
+sentencepiece
+torch
